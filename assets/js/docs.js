@@ -118,7 +118,7 @@ export const DOCS = {
 
   cuzky: {
     title: "쿠즈키",
-    updated: "2026-11-07 11:42",
+    updated: "2026-12-0111:42",
     file: "docs/cuzky.html",
     related: ["zky", "cupotify"],
     shortcuts: [
