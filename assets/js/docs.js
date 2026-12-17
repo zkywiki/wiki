@@ -98,7 +98,7 @@ export const REPO = {
 export const DOCS = {
   zky: {
     title: "즈키쿠",
-    updated: "2026-12-01 00:07",
+    updated: "2026-12-17 16:37",
     file: "docs/zky.html",
     related: ["cuzky", "concert", "cupotify"], // 관련 문서 박스
     shortcuts: [
